@@ -1,0 +1,11 @@
+{"id": "dev-01", "split": "dev", "input": "怎么退货", "checks": [{"type": "contains", "value": "结论："}, {"type": "max_chars", "value": 60}]}
+{"id": "dev-02", "split": "dev", "input": "运费谁出", "checks": [{"type": "contains", "value": "结论："}, {"type": "max_chars", "value": 60}]}
+{"id": "dev-03", "split": "dev", "input": "多久到账", "checks": [{"type": "contains", "value": "结论："}, {"type": "max_chars", "value": 60}]}
+{"id": "dev-04", "split": "dev", "input": "保修多久", "checks": [{"type": "contains", "value": "结论："}, {"type": "max_chars", "value": 60}]}
+{"id": "dev-05", "split": "dev", "input": "我买的外套想换一个颜色可以吗", "checks": [{"type": "contains", "value": "结论："}, {"type": "max_chars", "value": 60}]}
+{"id": "dev-06", "split": "dev", "input": "发票抬头写错了还能重新开吗", "checks": [{"type": "contains", "value": "结论："}, {"type": "max_chars", "value": 60}]}
+{"id": "dev-07", "split": "dev", "input": "能不能改成货到付款再发货", "checks": [{"type": "contains", "value": "结论："}, {"type": "max_chars", "value": 60}]}
+{"id": "dev-08", "split": "dev", "input": "下单以后怎么修改收货地址", "checks": [{"type": "contains", "value": "结论："}, {"type": "max_chars", "value": 60}]}
+{"id": "final-01", "split": "final", "input": "怎么注销", "checks": [{"type": "contains", "value": "结论："}, {"type": "max_chars", "value": 60}]}
+{"id": "final-02", "split": "final", "input": "周末发货吗", "checks": [{"type": "contains", "value": "结论："}, {"type": "max_chars", "value": 60}]}
+{"id": "final-03", "split": "final", "input": "收到的商品有破损应该怎么处理", "checks": [{"type": "contains", "value": "结论："}, {"type": "max_chars", "value": 60}]}
